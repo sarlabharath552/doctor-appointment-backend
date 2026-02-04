@@ -112,3 +112,11 @@ The server is running
 Routing is working correctly
 
 The project setup is valid
+
+
+---
+
+## Backend Setup Task
+
+This repository was created as part of the Backend Developer Internship Task 2.  
+It demonstrates a basic NestJS backend setup with a working Hello World API.
